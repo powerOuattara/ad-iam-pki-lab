@@ -1,0 +1,7 @@
+﻿*.pfx
+*.p12
+*.key
+*.pem
+*.env
+*secret*
+*password*
