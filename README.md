@@ -7,7 +7,7 @@
 * **Audit PowerShell :** script en lecture seule `scripts/Audit-AD-Baseline.ps1`.
 
 ## Preuves visuelles
-* `images/01-ad-tiering-gpo.png` — Arborescence OU & GPO
-* `images/02-pki-ldaps-check.png` — Export CA & test LDAPS (636)
-* `images/03-keycloak-iam-mfa.png` — Connexion Keycloak → LDAPS
-* `images/04-ad-audit-output.png` — Sortie de l'audit AD
+* `-ad-tiering-gpo.png` — Arborescence OU & GPO
+* `-pki-ldaps-check.png` — Export CA & test LDAPS (636)
+* `-keycloak-iam-mfa.png` — Connexion Keycloak → LDAPS
+* `-ad-audit-output.png` — Sortie de l'audit AD
